@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oferta especial | Intensivão GCM Angra dos Reis</title>
+<meta name="claude:search" content="Página de upsell do Intensivão GCM Angra dos Reis, do Instituto Souto: uma dobra só, com faixa em degradê correndo no topo, headline, espaço para vídeo, preço parcelado, botão verde pulsante de aceitar a oferta e link para recusar. Fundo preto com grid militar, luzes de sirene, degradê ouro-laranja-vermelho, fundo militar com grid. Landing page de oferta única.">
+<meta name="description" content="Oferta especial do Intensivão GCM Angra dos Reis: em 45 dias, estude somente o necessário, em cima do padrão da banca do concurso.">
+<meta name="theme-color" content="#000000">
+<meta name="robots" content="noindex">
+<link rel="preload" href="fonts/InterDisplay-Regular.woff" as="font" type="font/woff" crossorigin>
+<style>
+/* VOICE: tático e urgente, a última chamada antes de fechar a oferta
+   IDEA: a sala de briefing do Intensivão (grid de mapa, sirene, dossiê) condensada numa tela de oferta única
+   PICTURE: fundo militar com grid e luzes de sirene, vídeo com mira no centro
+   COLOUR and TYPE: preto, degradê ouro→laranja→vermelho, sirene azul/vermelha; Degular 700 + Inter Display, igual ao Intensivão
+   LAYOUT: faixa correndo no topo; coluna central com marca, headline, vídeo, preço, botão e recusa */
+@font-face{font-family:"Degular";src:local("Degular Semibold"),local("Degular-Semibold");font-weight:600;font-display:swap}
+@font-face{font-family:"Degular";src:local("Degular Bold"),local("Degular-Bold");font-weight:700;font-display:swap}
+@font-face{font-family:"Inter Display";src:url(fonts/InterDisplay-Regular.woff) format("woff");font-weight:300 400;font-display:swap}
+@font-face{font-family:"Inter Display";src:url(fonts/InterDisplay-Medium.woff) format("woff");font-weight:500;font-display:swap}
+@font-face{font-family:"Inter Display";src:url(fonts/InterDisplay-SemiBold.woff) format("woff");font-weight:600;font-display:swap}
+@font-face{font-family:"Inter Display";src:url(fonts/InterDisplay-Bold.woff) format("woff");font-weight:700 800;font-display:swap}
+@font-face{font-family:"IDfb";src:local("Arial"),local("ArialMT"),local("Liberation Sans"),local("Helvetica");font-weight:300 600;size-adjust:97%;ascent-override:99.87%;descent-override:24.87%;line-gap-override:0%}
+@font-face{font-family:"IDfb";src:local("Arial Bold"),local("Arial-BoldMT"),local("Liberation Sans Bold"),local("Helvetica Bold");font-weight:700 800;size-adjust:95.75%;ascent-override:101.17%;descent-override:25.19%;line-gap-override:0%}
+:root{--ink:#f4f4f6;--soft:#c8c9d0;--gray:#9a9ca8;--line:rgba(255,255,255,.08);--line2:rgba(255,255,255,.14);--gold:#ffd45a;--orange:#ffa21f;--az:#2f5bd3;--vm:#e5443a;
+  --grad:linear-gradient(90deg,#fff0c3 0%,#ffd660 22%,#ffa623 48%,#ff4a26 74%,#d4151b 100%);
+  --grad-btn:linear-gradient(100deg,#ffcf4d 0%,#ffa21f 40%,#ff5a26 75%,#e3161b 100%);
+  --disp:"Degular","Inter Display","IDfb","Helvetica Neue",Arial,sans-serif;--sans:"Inter Display","IDfb","Helvetica Neue",Helvetica,Arial,sans-serif;--mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;--ease:cubic-bezier(.22,.7,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{background:#000;color:var(--ink);font:16px/1.5 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit}:focus-visible{outline:2px solid var(--orange);outline-offset:3px}
+.g{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="gw" x1="0" x2="24" y1="0" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#ffd45a"/><stop offset="1" stop-color="#ff4a26"/></linearGradient>
+<symbol id="i-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 3l8 3v6c0 5-3.5 8.3-8 9.5C7.5 20.3 4 17 4 12V6z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+</defs></svg>
+
+<!-- ================= FAIXA DO TOPO ================= -->
+<style>
+.aviso{position:relative;z-index:6;background:var(--grad-btn);overflow:hidden;padding:13px 0}
+.aviso::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--az) 0 50%,var(--vm) 50% 100%);animation:sir 1.2s steps(2) infinite;z-index:2}
+@keyframes sir{50%{background:linear-gradient(90deg,var(--vm) 0 50%,var(--az) 50% 100%)}}
+.aviso-t{display:flex;width:max-content;height:18px;line-height:18px;animation:mq 34s linear infinite}
+.aviso span{white-space:nowrap;font:700 14px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:#1a0904}
+.aviso b{display:inline-block;width:7px;height:7px;margin:0 22px;border-radius:50%;background:#1a0904;vertical-align:middle;font-size:0}
+@media (max-width:767px){.aviso{padding:11px 0}.aviso span{font-size:11.5px;letter-spacing:.12em}}
+</style>
+<div class="aviso" role="note" aria-label="Condição única, somente agora e nessa página!"><div class="aviso-t" aria-hidden="true">
+<span>Condição única, somente agora e nessa página!<b>•</b>Condição única, somente agora e nessa página!<b>•</b>Condição única, somente agora e nessa página!<b>•</b></span><span>Condição única, somente agora e nessa página!<b>•</b>Condição única, somente agora e nessa página!<b>•</b>Condição única, somente agora e nessa página!<b>•</b></span>
+</div></div>
+
+<!-- ================= OFERTA (uma dobra) ================= -->
+<style>
+.of{position:relative;min-height:calc(100vh - 44px);min-height:calc(100svh - 44px);overflow:hidden;background:#000;isolation:isolate;display:flex;align-items:center;justify-content:center;padding:26px 20px 30px;text-align:center}
+.of::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);
+  background-size:56px 56px,56px 56px,280px 280px,280px 280px;background-position:center top;
+  -webkit-mask-image:radial-gradient(ellipse 75% 70% at 50% 40%,#000 30%,transparent 100%);mask-image:radial-gradient(ellipse 75% 70% at 50% 40%,#000 30%,transparent 100%)}
+.bgmil{position:absolute;inset:0;z-index:-3;pointer-events:none;background:url(img/bg-militar.jpg) right center/cover no-repeat;background-image:image-set(url(img/bg-militar.webp) type("image/webp"),url(img/bg-militar.jpg) type("image/jpeg"));opacity:.45;filter:saturate(.9)}
+.bgmil::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#000 0%,transparent 22%,transparent 70%,#000 100%),linear-gradient(90deg,rgba(0,0,0,.55),transparent 55%)}
+.luz{position:absolute;inset:0;z-index:-2;pointer-events:none;mix-blend-mode:screen;overflow:hidden}
+.luz i{position:absolute;top:-25%;width:70%;height:90%;opacity:0}
+.luz .az{left:-30%;background:radial-gradient(closest-side,rgba(47,91,211,.4),transparent);animation:pisca 2.4s ease-in-out infinite}
+.luz .vm{right:-30%;background:radial-gradient(closest-side,rgba(229,68,58,.36),transparent);animation:pisca 2.4s ease-in-out 1.2s infinite}
+@keyframes pisca{0%,100%{opacity:0}35%,50%{opacity:.55}}
+.col{position:relative;width:100%;max-width:640px;animation:sobe .9s var(--ease) both}
+@keyframes sobe{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.gm{display:inline-flex;align-items:center;gap:12px}
+.gm img{width:40px;height:54px;object-fit:contain;filter:drop-shadow(0 6px 14px rgba(0,0,0,.6))}
+.gm span{text-align:left;font:600 13px/1.1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+.gm strong{display:block;margin-top:3px;font-family:var(--disp);font-size:clamp(22px,2.4vw,30px);font-weight:700;letter-spacing:-.01em;line-height:1;text-transform:none}
+h1{margin:18px auto 0;font-family:var(--disp);font-weight:700;font-size:clamp(32px,4vw,52px);line-height:.96;letter-spacing:-.02em;text-transform:uppercase;text-wrap:balance}
+.sub{max-width:560px;margin:12px auto 0;font-size:17.5px;line-height:1.5;color:var(--soft);text-wrap:pretty}
+.sub b{color:#fff;font-weight:600}
+</style>
+<main class="of">
+  <div class="bgmil" aria-hidden="true"></div>
+  <div class="luz" aria-hidden="true"><i class="az"></i><i class="vm"></i></div>
+
+  <div class="col">
+    <div class="gm"><picture><source srcset="img/brasao.webp" type="image/webp"><img src="img/brasao.png" alt="Brasão da Guarda Civil Municipal de Angra dos Reis" width="40" height="54"></picture><span>Intensi<span class="g" style="letter-spacing:inherit">vão</span><strong class="g">GCM Angra dos Reis</strong></span></div>
+    <h1>Hackeamos a banca <span class="g">para facilitar a sua aprovação.</span></h1>
+    <p class="sub">Em <b>45 dias</b>, você estuda somente o necessário, em cima do padrão da banca do concurso. <b>Mesmo começando do zero. Mesmo com pouco tempo.</b></p>
+
+<style>
+.video{position:relative;margin:38px auto 0;max-width:500px;aspect-ratio:16/9;border-radius:18px;border:1px solid var(--line2);background:rgba(10,11,16,.7);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 30px 60px -24px rgba(0,0,0,.95),0 0 60px -20px rgba(255,74,38,.45)}
+.video::after{content:"";position:absolute;left:14px;right:14px;top:-1px;height:2px;background:var(--grad);opacity:.9;z-index:2}
+.video>i{position:absolute;width:16px;height:16px;border:0 solid rgba(255,162,31,.85);pointer-events:none;z-index:3}
+.video>i:nth-of-type(1){left:-6px;top:-6px;border-width:2px 0 0 2px}.video>i:nth-of-type(2){right:-6px;top:-6px;border-width:2px 2px 0 0}
+.video>i:nth-of-type(3){left:-6px;bottom:-6px;border-width:0 0 2px 2px}.video>i:nth-of-type(4){right:-6px;bottom:-6px;border-width:0 2px 2px 0}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:18px}
+.vcapa{position:absolute;inset:0;overflow:hidden;border-radius:18px;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:0 7%;text-align:left;
+  background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:28px 28px}
+.vcapa .t{font:700 clamp(24px,4vw,36px)/.98 var(--disp);letter-spacing:-.02em;text-transform:uppercase}
+.vcapa .t small{display:block;margin-top:10px;font:500 clamp(11px,1.8vw,12.5px)/1.3 var(--mono);letter-spacing:.14em;color:var(--gray)}
+.play{flex:none;width:clamp(62px,12vw,84px);aspect-ratio:1;border-radius:50%;background:var(--grad-btn);display:grid;place-items:center;box-shadow:0 0 0 10px rgba(255,122,38,.14),0 14px 40px -10px rgba(255,74,38,.8);animation:pulsa 2.2s ease-in-out infinite}
+.play svg{width:36%;margin-left:8%}
+@keyframes pulsa{50%{box-shadow:0 0 0 18px rgba(255,122,38,.05),0 14px 40px -10px rgba(255,74,38,.8)}}
+.rec{position:absolute;right:16px;top:14px;display:flex;align-items:center;gap:7px;font:700 11px var(--mono);letter-spacing:.16em;color:var(--soft);z-index:2}
+.rec::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--vm);box-shadow:0 0 10px var(--vm);animation:blink 1.2s steps(2) infinite}
+@keyframes blink{50%{opacity:.25}}
+</style>
+    <div class="video" id="video"><i></i><i></i><i></i><i></i>
+      <!-- Quando o vídeo chegar: troque o .vcapa abaixo por <iframe src="https://www.youtube.com/embed/ID_DO_VIDEO" title="Vídeo da oferta" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe> -->
+      <div class="vcapa"><span class="rec" aria-hidden="true">REC</span>
+        <div class="t">Toque e<br>assista <span class="g">o vídeo</span><small>Prof. Ismael Souto</small></div>
+        <div class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 3.5v17l15-8.5z" fill="#1a0700"/></svg></div>
+      </div>
+    </div>
+
+<style>
+.preco{margin-top:40px}
+.x12{font:700 clamp(20px,2.4vw,26px)/1 var(--disp);text-transform:uppercase;color:#fff;display:inline;margin-right:8px}
+.val{display:inline;font:700 clamp(46px,6vw,64px)/1 var(--disp);letter-spacing:-.025em}
+.vista{margin-top:6px;font-size:15.5px;color:var(--soft)}
+.vista strong{font-weight:600;color:#fff}
+.vista strong.g{color:transparent}
+.btn{text-decoration:none;position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;justify-content:center;margin:30px auto 0;width:fit-content;max-width:100%;min-height:68px;padding:20px 50px 20px 72px;border-radius:15.623px;border:1.196px solid rgba(208,252,3,.2);
+  background:radial-gradient(67.54% 100.03% at 50% 0%,#D0FC03 0%,#99BA02 25.48%,#677F01 62.5%,#4C5F01 100%);
+  box-shadow:0 5.98px 23.203px 0 rgba(103,127,1,.2),0 14.352px 53.701px 0 rgba(103,127,1,.5);
+  color:#fff;font:500 18px/1.2 var(--sans);text-align:center;transition:padding .5s ease,filter .5s ease;animation:pulsaBtn 2s ease-in-out infinite}
+@supports (color:color(display-p3 1 1 1)){.btn{border-color:color(display-p3 .851 .9843 .3176/.2);background:radial-gradient(67.54% 100.03% at 50% 0%,color(display-p3 .851 .9843 .3176) 0%,color(display-p3 .6237 .7238 .2247) 25.48%,color(display-p3 .4237 .4947 .143) 62.5%,color(display-p3 .3137 .3686 .098) 100%)}}
+.btn::before{content:"";position:absolute;top:0;left:0;height:100%;width:100px;opacity:0;background:#fff;box-shadow:0 0 30px 20px #ffffffaa;transform:skewX(-20deg);mix-blend-mode:plus-lighter;pointer-events:none;animation:brilhoBtn 2s linear infinite;z-index:1}
+@keyframes brilhoBtn{0%{opacity:0;left:0}25%{opacity:.2}50%{opacity:.4;left:50%}75%{opacity:.2}100%{opacity:0;left:100%}}
+@keyframes pulsaBtn{0%,100%{transform:scale(1)}50%{transform:scale(1.035)}}
+.btn .tx{position:relative;z-index:2;transition:transform .5s ease}
+.btn .seta{position:absolute;z-index:2;top:50%;left:34px;width:44px;height:44px;border-radius:200px;background:#fff;display:grid;place-items:center;transform:translate(-50%,-50%) scale(.4);transition:all .5s ease}
+.btn .seta svg{width:18px;height:18px;fill:transparent;transition:transform .5s ease,fill .5s ease}
+.btn:hover{padding:20px 80px 20px 50px;filter:brightness(1.2);animation-play-state:paused}
+.btn:hover .tx{transform:scale(1.05)}
+.btn:hover .seta{left:calc(100% - 40px);transform:translate(-50%,-50%) scale(1)}
+.btn:hover .seta svg{fill:#000;transform:rotate(360deg)}
+@media (max-width:600px){.btn{width:100%;padding:18px 24px 18px 56px;font-size:17px}.btn .seta{left:28px}.btn:hover{padding:18px 64px 18px 24px}}
+.garante{display:inline-flex;align-items:center;gap:10px;margin-top:12px;font-size:14.5px;line-height:1.35;color:#fff;text-align:left}
+.recusa{display:block;width:fit-content;margin:10px auto 0;padding:6px 4px;font-size:14px;color:var(--gray);text-decoration:underline;text-underline-offset:3px}
+.recusa:hover{color:var(--soft)}
+@media (max-width:767px){.of{align-items:flex-start;padding:24px 18px 28px}.sub{font-size:16px}}
+@media (min-width:1001px) and (max-height:960px){.video{max-width:440px;margin-top:30px}.preco{margin-top:32px}h1{font-size:clamp(30px,3.4vw,44px)}.sub{font-size:16.5px}}
+</style>
+    <div class="preco">
+      <p class="x12">12x de</p><div class="val g">R$ 30,72</div>
+      <p class="vista">ou <strong>R$ 297 à vista</strong> no cartão · No Pix sai por <strong class="g">R$ 247</strong></p>
+    </div>
+    <a class="btn" href="https://pay.hub.la/9NO0N335XtxPsPzifACH"><span class="seta" aria-hidden="true"><svg viewBox="0 0 448 512"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224H32c-17.7 0-32 14.3-32 32s14.3 32 32 32h306.7L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></span><span class="tx">Sim, eu aceito essa oferta especial!</span></a>
+    <div><p class="garante"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="url(#gw)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 4 5.5v6c0 5 3.4 8.6 8 10 4.6-1.4 8-5 8-10v-6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span>Garantia de 7 dias · Acesso até a prova</span></p></div>
+    <a class="recusa" href="#">Não, eu gostaria de recusar essa oferta</a>
+  </div>
+</main>
+</body></html>
